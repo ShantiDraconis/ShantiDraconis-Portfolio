@@ -1,0 +1,33 @@
+{
+  "sourceCommit": "bc5243477cf101ca307dc44a6b8d0229acb4495b",
+  "sourcePath": "portfolio/msc-newbuilding/12-energy-model.csv",
+  "grossKwhDay": 20708,
+  "averageKw": 862.8333333333334,
+  "checks": {
+    "sum": true,
+    "solar": true,
+    "wind": true,
+    "wave": true
+  },
+  "renewableGross": 17600,
+  "wasteGross": 3108,
+  "netEnergyVerified": false,
+  "scenarioPeople": 6000,
+  "urine1000": {
+    "theoreticalAmmoniaKg": 12.142857142857142,
+    "grossElectricKwh": 17.578
+  },
+  "foodWaste1000": {
+    "grossElectricKwhRange": [
+      175,
+      350
+    ]
+  },
+  "limitations": [
+    "unverified yields and capacity factors",
+    "parasitic loads and drag unknown",
+    "actual vessel demand unknown",
+    "no autonomy or certification claim"
+  ],
+  "resourceModel": "src/models/resource_flows.py is a placeholder; mixed-unit bottleneck aggregation and missing flows require correction"
+}
