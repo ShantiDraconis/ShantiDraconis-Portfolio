@@ -1,0 +1,70 @@
+{
+  "scope": "confirmed central repositories from inventory",
+  "repositories": [
+    {
+      "name": "ShantiDraconis",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "ShantiDraconis-Portfolio",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Portfolio",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "ShantiDraconis-Publications",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Publications",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "ShantiDraconis-OS",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-OS",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "ShantiDraconis-Data",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Data",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "ShantiDraconis-Architecture-",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Architecture-",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "ShantiDraconis-Urbanism",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Urbanism",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "ShantiDraconis-Sustainability-",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Sustainability-",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "M-Core",
+      "url": "https://github.com/ShantiDraconis/M-Core",
+      "visibility": "public",
+      "contentAudit": "pending"
+    },
+    {
+      "name": "Lake-Universal",
+      "url": "https://github.com/ShantiDraconis/Lake-Universal",
+      "visibility": "public",
+      "contentAudit": "pending"
+    }
+  ],
+  "restrictedCandidates": {
+    "count": 4,
+    "disclosure": "names withheld pending release review"
+  },
+  "inventoryTotal": 278
+}
