@@ -1,0 +1,278 @@
+{
+  "author": "Tiago Faliari",
+  "inventoryCount": 278,
+  "publicCount": 54,
+  "publicRepositories": [
+    {
+      "name": "atk-math-core-public",
+      "url": "https://github.com/ShantiDraconis/atk-math-core-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "m-core-riemann",
+      "url": "https://github.com/ShantiDraconis/m-core-riemann",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "atk-riemann-public",
+      "url": "https://github.com/ShantiDraconis/atk-riemann-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "copilot-cli",
+      "url": "https://github.com/ShantiDraconis/copilot-cli",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "Universal-translation-0-0",
+      "url": "https://github.com/ShantiDraconis/Universal-translation-0-0",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "indus-operational-mathematics",
+      "url": "https://github.com/ShantiDraconis/indus-operational-mathematics",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "The-Algebra-of-Ideterminate-I",
+      "url": "https://github.com/ShantiDraconis/The-Algebra-of-Ideterminate-I",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "M-Core",
+      "url": "https://github.com/ShantiDraconis/M-Core",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "clay-riemann-proof",
+      "url": "https://github.com/ShantiDraconis/clay-riemann-proof",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "Elyon-Public-Proof",
+      "url": "https://github.com/ShantiDraconis/Elyon-Public-Proof",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "m-core-p-vs-np",
+      "url": "https://github.com/ShantiDraconis/m-core-p-vs-np",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "m-core-yang-mills",
+      "url": "https://github.com/ShantiDraconis/m-core-yang-mills",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "lean-refinement-bridge",
+      "url": "https://github.com/ShantiDraconis/lean-refinement-bridge",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "ShantiDraconis-Publications",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Publications",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "ShantiDraconis-Sustainability-",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Sustainability-",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "clay-bsd-proof",
+      "url": "https://github.com/ShantiDraconis/clay-bsd-proof",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "TauCeti",
+      "url": "https://github.com/ShantiDraconis/TauCeti",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "ShantiDraconis-OS",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-OS",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "lighting-tech-portfolio-00",
+      "url": "https://github.com/ShantiDraconis/lighting-tech-portfolio-00",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "m-core-openai-ns-audit",
+      "url": "https://github.com/ShantiDraconis/m-core-openai-ns-audit",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "clay-p-vs-np-statement",
+      "url": "https://github.com/ShantiDraconis/clay-p-vs-np-statement",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "atk-hodge-public",
+      "url": "https://github.com/ShantiDraconis/atk-hodge-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "atk-bsd-public",
+      "url": "https://github.com/ShantiDraconis/atk-bsd-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "clay-p-vs-np-proof",
+      "url": "https://github.com/ShantiDraconis/clay-p-vs-np-proof",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "atk-certified-priority-record",
+      "url": "https://github.com/ShantiDraconis/atk-certified-priority-record",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "m-core-beal",
+      "url": "https://github.com/ShantiDraconis/m-core-beal",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "atk-p-vs-np-public",
+      "url": "https://github.com/ShantiDraconis/atk-p-vs-np-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "sound-tech-portfolio-00",
+      "url": "https://github.com/ShantiDraconis/sound-tech-portfolio-00",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "atk-yang-mills-public",
+      "url": "https://github.com/ShantiDraconis/atk-yang-mills-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "atk-navier-stokes-public",
+      "url": "https://github.com/ShantiDraconis/atk-navier-stokes-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "-m-core-mathematical-core",
+      "url": "https://github.com/ShantiDraconis/-m-core-mathematical-core",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "creative-direction-portfolio-00",
+      "url": "https://github.com/ShantiDraconis/creative-direction-portfolio-00",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "federated-trivalent-manifold",
+      "url": "https://github.com/ShantiDraconis/federated-trivalent-manifold",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "clay-bsd-statement",
+      "url": "https://github.com/ShantiDraconis/clay-bsd-statement",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "Lake-Universal",
+      "url": "https://github.com/ShantiDraconis/Lake-Universal",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "ShantiDraconis-Data",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Data",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "beal-proof",
+      "url": "https://github.com/ShantiDraconis/beal-proof",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "mvei-formal-public",
+      "url": "https://github.com/ShantiDraconis/mvei-formal-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "ShantiDraconis",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "atk-beal-public",
+      "url": "https://github.com/ShantiDraconis/atk-beal-public",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "ShantiDraconis-Urbanism",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Urbanism",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "ShantiDraconis-Portfolio",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Portfolio",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "grh-lean",
+      "url": "https://github.com/ShantiDraconis/grh-lean",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "symplectic-geometry",
+      "url": "https://github.com/ShantiDraconis/symplectic-geometry",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "clay-riemann-statement",
+      "url": "https://github.com/ShantiDraconis/clay-riemann-statement",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "beal-statement",
+      "url": "https://github.com/ShantiDraconis/beal-statement",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "-Lake-Universal",
+      "url": "https://github.com/ShantiDraconis/-Lake-Universal",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "clay-navier-stokes-statement",
+      "url": "https://github.com/ShantiDraconis/clay-navier-stokes-statement",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "installations-design-00",
+      "url": "https://github.com/ShantiDraconis/installations-design-00",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "stage-management-portfolio-00",
+      "url": "https://github.com/ShantiDraconis/stage-management-portfolio-00",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "ShantiDraconis-Architecture-",
+      "url": "https://github.com/ShantiDraconis/ShantiDraconis-Architecture-",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "clay-navier-stokes-proof",
+      "url": "https://github.com/ShantiDraconis/clay-navier-stokes-proof",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "lean-uniform-bounds",
+      "url": "https://github.com/ShantiDraconis/lean-uniform-bounds",
+      "review": "content and history audit required"
+    },
+    {
+      "name": "M-Navier-Stokes",
+      "url": "https://github.com/ShantiDraconis/M-Navier-Stokes",
+      "review": "content and history audit required"
+    }
+  ],
+  "privateInventory": "excluded from public manifest"
+}
