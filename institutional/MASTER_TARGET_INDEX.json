@@ -1,0 +1,318 @@
+{
+  "author": "Tiago Faliari",
+  "count": 52,
+  "targets": [
+    {
+      "name": "OpenAI",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Anthropic",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Google DeepMind",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "NVIDIA",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Microsoft Research",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "IBM Research",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Meta AI",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Amazon AWS",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Apple",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Cloudflare",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Railway",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Backblaze",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "StorageReview",
+      "sector": "AI and technology",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Zaha Hadid Architects",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Foster + Partners",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "BIG",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Santiago Calatrava",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Arup",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Buro Happold",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Autodesk",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Dassault Systèmes",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Siemens",
+      "sector": "Architecture and engineering",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "DNV",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Lloyd's Register",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Wärtsilä",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "ABB Marine",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Damen",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Fincantieri",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Meyer Werft",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "MSC Group",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Royal Caribbean",
+      "sector": "Maritime",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "ESA",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "NASA",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "SpaceX",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Blue Origin",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Airbus",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Thales Alenia Space",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Axiom Space",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "ICON",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Sierra Space",
+      "sector": "Space",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "TAIT",
+      "sector": "Entertainment",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Balich Wonder Studio",
+      "sector": "Entertainment",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Olympic Organising Committees",
+      "sector": "Entertainment",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "ARIA",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Horizon Europe",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "European Innovation Council",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "EuroHPC",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Innovate UK",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "NLnet",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Simons Foundation",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "Lean FRO",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    },
+    {
+      "name": "XPRIZE",
+      "sector": "Funding",
+      "applicationChannelStatus": "unverified",
+      "packageStatus": "not_generated"
+    }
+  ]
+}
