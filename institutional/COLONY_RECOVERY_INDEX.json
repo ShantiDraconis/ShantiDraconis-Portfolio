@@ -1,0 +1,34 @@
+{
+  "status": "recovery_in_progress",
+  "branchesDiscovered": 41,
+  "repositories": 6,
+  "priority": [
+    {
+      "repo": "Lunar-Hive",
+      "branch": "copilot/expand-terra-colony"
+    },
+    {
+      "repo": "Lunar-Hive",
+      "branch": "copilot/analyze-lunar-hive-architecture"
+    },
+    {
+      "repo": "Lunar-Hive",
+      "branch": "copilot/add-hardware-and-milestone-files"
+    },
+    {
+      "repo": "Lunar-Hive",
+      "branch": "copilot/generate-technical-manifests"
+    },
+    {
+      "repo": "Eclectic_S",
+      "branch": "copilot/create-repository-structure"
+    },
+    {
+      "repo": "universal-sustainable-engineering",
+      "branch": "audit/energy-claims-20261109"
+    }
+  ],
+  "verifiedCalculations": 0,
+  "next": "Inspect branch trees and recover exact engineering inputs, equations, units, outputs and tests; preserve provenance.",
+  "scope": "Branch discovery only; pagination completeness and engineering results not verified."
+}
