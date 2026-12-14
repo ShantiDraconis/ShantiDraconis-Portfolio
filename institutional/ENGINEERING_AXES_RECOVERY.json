@@ -1,0 +1,53 @@
+{
+  "source": {
+    "repository": "universal-sustainable-engineering",
+    "commit": "b4c0325db1e42ef8dfb20913683125cefbc3bceb",
+    "path": "docs/PRIZE_ALIGNMENT.md"
+  },
+  "axes": [
+    {
+      "historical": "Lunar Hotel",
+      "programme": "Lunar Hive",
+      "next": "habitat mass and energy balance",
+      "status": "concept_recovered",
+      "validated": false
+    },
+    {
+      "historical": "Autonomous Ship",
+      "programme": "Ecletic S",
+      "next": "propulsion and energy budget",
+      "status": "concept_recovered",
+      "validated": false
+    },
+    {
+      "historical": "Infinite Energy",
+      "programme": "Energy research",
+      "next": "net energy balance and external inputs",
+      "status": "concept_recovered",
+      "validated": false
+    },
+    {
+      "historical": "Movement Mechanisms",
+      "programme": "Mobility",
+      "next": "force power and efficiency",
+      "status": "concept_recovered",
+      "validated": false
+    },
+    {
+      "historical": "Extreme Urbanism",
+      "programme": "Terra Colony",
+      "next": "land water energy and population balances",
+      "status": "concept_recovered",
+      "validated": false
+    }
+  ],
+  "historicalBranchHeadsResolved": 6,
+  "engineeringCalculationsRecovered": 0,
+  "prizeStatus": "aspirational; no verified submission or award",
+  "excludedClaims": [
+    "unvalidated tenfold efficiencies",
+    "unverified corporate commitments",
+    "unlimited energy"
+  ],
+  "next": "Recover original quantitative models; test conservation and feasibility; do not treat concept descriptions as demonstrated performance."
+}
