@@ -1,0 +1,23 @@
+{
+  "author": "Tiago Faliari",
+  "initiative": "Shanti Draconis",
+  "tagline": "From Earth to Ocean to Space",
+  "orcid": null,
+  "orcidStatus": "requires confirmed identifier",
+  "divisions": [
+    "M-Core",
+    "Shanti OS",
+    "Architecture",
+    "Urbanism",
+    "Sustainability",
+    "Ecletic S",
+    "Lunar Hive",
+    "UMMI",
+    "Olympic Systems",
+    "Escola-Barco"
+  ],
+  "targets": 52,
+  "documentsPerTarget": 6,
+  "publicationPolicy": "Open by default after privacy, licensing and evidence review",
+  "mathematicalClosure": "not established"
+}
